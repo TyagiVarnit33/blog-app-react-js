@@ -10,7 +10,11 @@ import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import Home from "./pages/Home";
 import { AuthLayout, Login } from './Components/index.js'
 import AddPost from './pages/AddPost.jsx'
+<<<<<<< HEAD
 import Signup from './pages/Signup'
+=======
+import Signup from './pages/SignUp'
+>>>>>>> 205dadaabe4efdf4cd52e649dd8216445558cd9a
 import EditPost from './pages/EditPost'
 import Post from './pages/Post'
 import AllPost from "./pages/AllPost"
